@@ -1,0 +1,761 @@
+/*------------------------------------------------------------------------------------------------------------------font-face*/
+
+/* @font-face {
+	font-family: 'honitonbold';
+	src: url('../fontfiles/honiton-bold-webfont.eot');
+	src: url('../fontfiles/honiton-bold-webfont.eot?#iefix') format('embedded-opentype'),
+	url('../fontfiles/honiton-bold-webfont.woff2') format('woff2'),
+	url('../fontfiles/honiton-bold-webfont.woff') format('woff'),
+	url('../fontfiles/honiton-bold-webfont.ttf') format('truetype'),
+	url('../fontfiles/honiton-bold-webfont.svg#honitonbold') format('svg');
+	font-weight: normal;
+	font-style: normal;/*
+	-moz-font-feature-settings: "locl=1", "numr=1", "dnom=1", "frac=1", "ordn=1", "liga=1";
+	-moz-font-feature-settings: "locl", "numr", "dnom", "frac", "ordn", "liga";
+	-ms-font-feature-settings: "locl", "numr", "dnom", "frac", "ordn", "liga";
+	-webkit-font-feature-settings: "locl", "numr", "dnom", "frac", "ordn", "liga";
+	font-feature-settings: "locl", "numr", "dnom", "frac", "ordn", "liga";*/
+	unicode-range: U+0-10FFFF, U+2202, U+2021, U+2020, U+221E, U+2260, U+221A, U+0192, U+03C0, U+2248, U+0141, U+0142, U+0160, U+0161, U+017D, U+017E, U+2211, U+03A0, U+03A9, U+0394, U+25CA, U+FB03, U+FB04, U+02C7, U+030C, U+02D8, U+0306, U+2264, U+2265, U+0120, U+0121;
+
+}
+
+@font-face {
+	font-family: 'honitonregular';
+	src: url('../fontfiles/honiton-regular-webfont.eot');
+	src: url('../fontfiles/honiton-regular-webfont.eot?#iefix') format('embedded-opentype'),
+	url('../fontfiles/honiton-regular-webfont.woff2') format('woff2'),
+	url('../fontfiles/honiton-regular-webfont.woff') format('woff'),
+	url('../fontfiles/honiton-regular-webfont.ttf') format('truetype'),
+	url('../fontfiles/honiton-regular-webfont.svg#honitonregular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+	-moz-font-feature-settings: "locl=1", "ordn=1", "liga=1";
+	-moz-font-feature-settings: "locl", "ordn", "liga";
+	-ms-font-feature-settings: "locl", "ordn", "liga";
+	-webkit-font-feature-settings: "locl", "ordn", "liga";
+	font-feature-settings: "locl", "ordn", "liga";
+	unicode-range: U+0-10FFFF, U+2202, U+2021, U+2020, U+221E, U+2260, U+221A, U+0192, U+03C0, U+2248, U+0141, U+0142, U+0160, U+0161, U+017D, U+017E, U+2211, U+03A0, U+03A9, U+0394, U+25CA, U+FB03, U+FB04, U+02C7, U+030C, U+02D8, U+0306, U+2264, U+2265, U+0120, U+0121;
+
+} */
+
+@font-face {
+    font-family: 'ratkingregular';
+    src: url('../work/space_between-site/fontfiles/ratking-regular-webfont.eot');
+    src: url('../work/space_between-site/fontfiles/ratking-regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('../work/space_between-site/fontfiles/ratking-regular-webfont.woff2') format('woff2'),
+         url('../work/space_between-site/fontfiles/ratking-regular-webfont.woff') format('woff'),
+         url('../work/space_between-site/fontfiles/ratking-regular-webfont.ttf') format('truetype'),
+         url('../work/space_between-site/fontfiles/ratking-regular-webfont.svg#ratkingregular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+	font-family: 'ratkingjoined';
+	src: url('../work/space_between-site/fontfiles/ratking-joined-webfont.eot');
+	src: url('../work/space_between-site/fontfiles/ratking-joined-webfont.eot?#iefix') format('embedded-opentype'),
+	url('../work/space_between-site/fontfiles/ratking-joined-webfont.woff2') format('woff2'),
+	url('../work/space_between-site/fontfiles/ratking-joined-webfont.woff') format('woff'),
+	url('../work/space_between-site/fontfiles/ratking-joined-webfont.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+	-moz-font-feature-settings:"calt=1";
+	-moz-font-feature-settings:"calt";
+	-ms-font-feature-settings:"calt";
+	-webkit-font-feature-settings:"calt";
+	font-feature-settings:"calt";
+
+}
+
+/*------------------------------------------------------------------------------------------------------------------base-styles*/
+
+html, body {
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	font-family: "honitonregular";
+	background-color: #FFCCCC;
+	color: #0066FF;
+	font-variant-ligatures: common-ligatures;
+	font-variant-ligatures: discretionary-ligatures;
+	font-variant-ligatures: contextual;
+	font-size: 12px;
+	cursor: default;
+	overflow-x: hidden;
+	overflow-y: auto;
+}
+
+p {
+	font-family: inherit;
+	color: inherit;
+	cursor: default;
+}
+
+h1 {
+	text-align: center;
+	font-family: "honitonbold";
+	color: inherit;
+	font-size: 3em;
+	cursor: default;
+}
+
+h2, h3, h4, h5, h6 {
+	font-family: inherit;
+	color: inherit;
+	cursor: default;
+}
+
+.h2-centered {
+	text-align: center;
+}
+
+a {
+	font-family: inherit;
+	color: inherit;
+	cursor: pointer;
+}
+
+a:hover {
+	font-family: inherit;
+	color: inherit;
+	text-decoration: none;
+	border-bottom-width: 2px;
+}
+
+a:active, a:focus {
+	color: inherit;
+}
+
+select {
+	background-color: transparent;
+	outline: none;
+}
+
+::selection {
+	color: inherit;
+	background-color: transparent;
+	outline: none;
+}
+
+li {
+	list-style: none;
+	list-style-position: outside;
+	text-indent: 0;
+	text-align: center;
+	cursor: default;
+}
+
+input {
+	background-color: transparent;
+	border: none;
+	color: inherit;
+	outline: none;
+}
+
+/*------------------------------------------------------------------------------------------------main-media-query-breakpoints*/
+
+.mobile {
+	display: block;
+}
+
+.desktop {
+	display: none;
+}
+
+@media (min-width: 1024px) {
+	.mobile {
+		display: none;
+	}
+
+	.desktop {
+		display: block;
+	}
+}
+
+/*------------------------------------------------------------------------------------------------------------------------------------------accordion*/
+
+.accordion {
+	outline: none;
+	cursor: pointer;
+}
+
+.ui-state-focus { outline: none; }
+
+.ui-accordion-header {outline: none;}
+
+/*------------------------------------------------------------------------------------------------------------------------------------------coming-soon-header*/
+
+.coming-soon-header {
+	font-size: 9vw;
+	font-family: "honitonbold";
+	font-weight: normal;
+	text-align: center;
+	float: left;
+	width: 100vw;
+	position: absolute;
+	margin: 36vh auto;
+	color: inherit;
+	-webkit-text-fill-color: transparent; 
+	-webkit-text-stroke-width: 2px;
+   	-webkit-text-stroke-color: #0066FF;
+}
+
+.coming-soon-header-mobile {
+	font-size: 20vw;
+	font-family: "honitonbold";
+	margin: 30vh auto;
+	opacity: 0.8;
+	color: inherit;
+	-webkit-opacity: 1;
+	-webkit-text-fill-color: transparent; 
+	-webkit-text-stroke-width: 2px;
+   	-webkit-text-stroke-color: inherit;
+}
+
+.coming-soon-header-holder-mobile {
+	position: absolute;
+	z-index: 2;
+	width: 100%;
+	height: 100%;
+	overflow: auto;
+	text-align: center;
+}
+
+.coming-soon-header a {
+	opacity: 1;
+	color: inherit;
+	-webkit-text-fill-color: transparent; 
+	-webkit-text-stroke-width: 2px;
+   	-webkit-text-stroke-color: #0066FF;
+}
+
+.coming-soon-header a:hover {
+	padding-bottom: -200px;
+	border-bottom: 2px solid #0066FF;
+	-webkit-text-fill-color: transparent; 
+	-webkit-text-stroke-width: 2px;
+   	-webkit-text-stroke-color: #0066FF;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------------------------contact-link-header*/
+
+.contact-link-header {
+	font-size: 6vw;
+	font-family: "honitonbold";
+	font-weight: normal;
+	text-align: center;
+	position: relative;
+	top: 34.5vh;
+}
+
+.contact-link-header a:hover {
+	opacity: 0.8;
+	color: inherit;
+	-webkit-opacity: 1;
+	-webkit-text-fill-color: transparent; 
+	-webkit-text-stroke-color-opacity: 1; 
+	-webkit-text-stroke-width: 1px;
+   	-webkit-text-stroke-color: inherit;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------contents-subheading*/
+
+.contents-subheading {
+	font-size: 2.4em; 
+	position: relative; 
+	height: 100%; top: 0; 
+	line-height: 3em; 
+	text-align: right;
+	color: inherit;
+	font-family: "honitonbold";
+}
+
+.contents-subheading-link:hover {
+	text-decoration: underline;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------enlarge-text-hover*/
+
+.enlarge-text-hover {
+	z-index: 100;
+	font-size: font-size: 15pt;
+	 -webkit-transition: font-size 4s; /* Safari */
+    	transition: font-size 4s;
+    	position: absolute;
+}
+
+.enlarge-text-hover:hover {
+	font-size: 12vw;
+	 -webkit-transition: font-size 4s; /* Safari */
+    	transition: font-size 4s;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------------------------foot-of-page*/
+
+.foot-of-page {
+	height: 120px;
+	clear: both; 
+	background-color: transparent;
+	color: transparent;
+	text-align: center;
+}
+
+.foot-of-page p {
+	padding-top: 100px;
+	font-size: 11px;
+}
+
+.foot-of-page p::selection {
+	color: #0066FF;
+	background-color: #FFCCCC;
+}
+
+
+/*------------------------------------------------------------------------------------------------------------------------------------------header-bar*/
+
+.header-bar {
+	width: 100%;
+	position: fixed;
+	float: left;
+	overflow: visible;
+	padding: 10px 20px;
+	margin-bottom: 20px;
+	z-index: 99;
+}
+
+.header-bar-left {
+	position: fixed;
+	left: 20px;
+}
+
+.header-bar-left-text {
+	text-align: left;
+	z-index: 100;
+}
+
+.header-bar-right {
+	position: fixed;
+	right: 20px;
+}
+
+.header-bar-right-text {
+	text-align: right;
+	cursor: pointer;
+}
+
+.header-bar-right-text:hover{
+	color: inherit;
+	opacity: 0.8;
+}
+
+.header-bar-right-text a:hover{
+	color: inherit;
+	opacity: 0.8;
+}
+
+.header-left-accordion {
+	padding-left: 10px; 
+	display: inline;
+	z-index: 100;
+}
+
+.header-left-accordion-item {
+	padding-left: 10px; 
+	display: inline;
+	font-size: 1.2em;
+}
+
+.header-left-accordion-items {
+	font-family: "honitonregular";
+	position: fixed;
+	top: 30px;
+	left: 60px;
+}
+
+.menu-icon {
+	color: inherit;
+	font-family: "honitonregular", helvetica, sans-serif;
+	font-size: 48px;
+	line-height: 1;
+	margin: 0;
+	z-index: 100;
+}
+
+.menu-icon a:hover{
+	text-decoration: none;
+}
+
+@media (max-height: 400px) {
+	.menu-icon {
+		font-size: 36px;
+	}
+}
+
+/*--------------------------------------------------------------------------------------------------------------------------hero-text*/
+
+.hero-text {
+	font-size: 2.4em; 
+	line-height: 2em;
+}
+
+.hero-text a {
+	text-decoration: underline;
+}
+
+.hero-text a:hover {
+	text-decoration: none;
+}
+
+.hero-text-holder {
+	max-width: 600px;
+}
+
+@media (max-width: 768px) {
+	.hero-text {
+		font-size: 1.6em;
+		line-height: 2em;
+	}
+
+	.hero-text-holder {
+		padding: 20px;
+		margin: 20px auto;
+		height: auto;
+	}
+}
+
+
+/*--------------------------------------------------------------------------------------------------------------------------layout*/
+
+.w100-h100 {
+	left: 0;
+	display: block;
+	position: absolute;
+	float: left;
+	clear: both;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	overflow: visible;
+}
+
+.left-50w-100h {
+	left: 0;
+	display: block;
+	float: left;
+	clear: left;
+	width: 50vw;
+	height: 100vh;
+	margin: 0;
+	overflow: visible;
+}
+
+.right-50w-100h {
+	right: 0;
+	display: block;
+	float: left;
+	clear: right;
+	width: 50vw;
+	height: 100vh;
+	margin: 0;
+	overflow: visible;
+}
+
+#myContainer {width: 100vw; height: 100vh; position: fixed; overflow: visible; z-index: -1;}
+
+/*------------------------------------------------------------------------------------------------------------------------over-p5*/
+
+.over-p5 {
+	position: absolute;
+	z-index: 2;
+	background-color: transparent;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------p-index*/
+
+.p-index {
+	font-size: 4.6vw;
+	font-weight: 300;
+	font-size: 6vh;
+	line-height: 1.3;
+}
+
+.p-index-link {
+	opacity: 0.8;
+	color: inherit;
+	-webkit-opacity: 1;
+	-webkit-text-fill-color: transparent; 
+	-webkit-text-stroke-color-opacity: 1; 
+	-webkit-text-stroke-width: 1px;
+   	-webkit-text-stroke-color: inherit;
+}
+
+.p-index-link:hover {
+	color: inherit;
+	opacity: 1;
+	-webkit-text-fill-color: inherit; 
+	-webkit-text-stroke-width: 0;
+}
+
+.p-blue {
+	color: #0066FF;
+	opacity: 1;
+}
+
+.p-pink {
+	color: #FFCCCC;
+	opacity: 1;
+	-webkit-font-smoothing: antialiased;
+}
+
+.a-pink {
+	color: #FFCCCC;
+	opacity: 1;
+}
+
+.a-pink:hover {
+	color: inherit;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------page-header*/
+
+.page-header {
+	-webkit-transform: rotate(-90deg);
+	/* Firefox */
+	-moz-transform: rotate(-90deg);
+	/* IE */
+	-ms-transform: rotate(-90deg);
+	/* Opera */
+	-o-transform: rotate(-90deg);
+	/* Internet Explorer */
+	filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=3);
+	clear: left;
+	border: none;
+	position: fixed;
+	top: 180px;
+	left: -115px;
+	float: left;
+	text-align: left;
+	font-size: 3.6em;
+	line-height: 1px;
+}
+
+.page-header a:hover {
+	text-decoration: underline;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------p-index-desktop*/
+
+@media (min-width: 768px) {
+	.p-index-holder-desktop {
+	height: 100vh;
+	width: 64%;
+	margin-left: auto;
+	margin-right: auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	clear:  both;
+
+	}
+}
+
+/*------------------------------------------------------------------------------------------------------------------------p-index-mobile*/
+
+.p-index-holder-mobile {
+	position: absolute;
+	z-index: 2;
+	width: 100vw;
+	overflow: auto;
+	text-align: center;
+}
+
+.p-index-mobile {
+	font-size: 9vw;
+	font-family: "honitonbold";
+	margin: 15vh auto;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------p5-cover*/
+
+.p5-cover-mobile {
+	width: 101vw;
+	height: 101vh;
+	position: fixed;
+	overflow: hidden;
+	padding: 0;
+	margin: 0;
+	z-index: 1;
+	display: block;
+}
+
+@media (min-width: 768px) {
+	.p5-cover-mobile {
+		display:  none;
+	}
+}
+
+/*------------------------------------------------------------------------------------------------------------------------semester-header*/
+
+.semester-header {
+	font-size: 6vw;
+	font-family: "honitonbold";
+	text-align: center;
+	position: relative;
+	top: 34.5vh;
+}
+
+.semester-header-link:hover {
+	opacity: 0.8;
+	color: inherit;
+	-webkit-opacity: 1;
+	-webkit-text-fill-color: transparent; 
+	-webkit-text-stroke-color-opacity: 1; 
+	-webkit-text-stroke-width: 1px;
+   	-webkit-text-stroke-color: inherit;
+}
+
+.semester-header-mobile {
+	font-size: 9vw;
+	font-family: "honitonbold";
+	top: 38vh;
+	margin: 20vh auto;
+}
+
+.semester-header-holder-mobile {
+	position: absolute;
+	z-index: 2;
+	top: 10vh;
+	width: 100vw;
+	overflow: auto;
+	text-align: center;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------studio-image-holder*/
+
+.studio-image-holder {
+	width: 100%;
+	height: 100%;
+	text-align: center; 
+	background-color: #0066FF;
+	opacity: 0.2;
+}
+
+.studio-image-holder:hover {
+	width: 100%;
+	height: 100%;
+	text-align: center; 
+	background-color: #FFFF33;
+	opacity: 1;
+	webkit-transition: background-color 0.3s ease-in-out;
+	-moz-transition: background-color 0.3s ease-in-out;
+	-o-transition: background-color 0.3s ease-in-out;
+	transition: background-color 0.3s ease-in-out;
+
+	webkit-transition: opacity 0.3s ease-in-out;
+	-moz-transition: opacity 0.3s ease-in-out;
+	-o-transition: opacity 0.3s ease-in-out;
+	transition: opacity 0.3s ease-in-out;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------title-top*/
+
+.semester-title-top {
+	text-align: center; 
+	font-size: 3em; 
+	font-family: "honitonbold";
+}
+
+.semester-title-top:hover {
+	text-decoration: underline;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------web-preview-iframe*/
+
+.web-preview-iframe {
+	display: none;
+	/*border: 30px solid #0066FF; 
+	border-radius: 3vw; */
+	border: none;
+	width: 100%;
+	height: 75vh;
+}
+
+.vimeo-iframe-mobile {
+	display: inline;
+	border: none;
+	padding: 0;
+	position: relative;
+	left: -15px;
+	width: 100vw;
+	overflow: visible;
+	height: 56vw;
+}
+
+.vimeo-iframe-desktop {
+	display: none;
+	border: none; 
+	width: 100%;
+	height: 65vh;
+}
+
+@media (min-width: 768px) {
+	.web-preview-iframe {
+		display: inline;
+	}
+	.vimeo-iframe-desktop {
+		display: inline;
+	}
+	.vimeo-iframe-mobile {
+		display: none;
+	}
+}
+
+/*------------------------------------------------------------------------------------------------------------------------work-img-row*/
+
+.work-img-row {
+	margin: 20px 0;
+	width: 100%;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------work-project-text*/
+
+.work-project-text {
+	padding: 20px 15px;
+	font-size: 1.2em;
+}
+
+.work-project-text a {
+	text-decoration: underline;
+}
+
+.work-project-text a:hover {
+	text-decoration: none;
+}
+
+.2-column-text {
+	-webkit-column-count: 1; 
+	-moz-column-count: 1; 
+	column-count: 1;
+}
+
+@media (min-width: 768px) {
+
+	.2-column-text {
+		-webkit-column-count: 2; 
+		-moz-column-count: 2; 
+		column-count: 2;
+		padding: 0;
+	}
+
+	.work-project-text {
+		font-size: 1.1em;
+	}
+}
+
+/*------------------------------------------------------------------------------------------------------------------------work-thumbnail-image*/
+
+.work-thumbnail-image:active {
+	opacity: 0.8;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------*/
